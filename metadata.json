@@ -1,0 +1,6 @@
+{
+  "name": "Recebíveis Pro — Gestão de Serviços & Faturamento",
+  "description": "Sistema full-stack de gestão de serviços prestados, consolidação de fechamento mensal, emissão de NFS-e e controle de recebíveis para consultorias e prestadores de serviço.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
